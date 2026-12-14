@@ -1,0 +1,17 @@
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8085:80"
+    volumes:
+      - ./data:/var/www/app/data   # a base de dados SQLite fica nesta pasta
+
+  # Lembrete diário: verifica de 5 em 5 minutos se deve enviar a notificação.
+  lembrete:
+    build: .
+    restart: unless-stopped
+    user: www-data
+    volumes:
+      - ./data:/var/www/app/data
+    command: sh -c 'while true; do php bin/lembrete.php; sleep 300; done'

@@ -1,0 +1,17 @@
+{
+  "name": "Budget Diário",
+  "short_name": "Budget",
+  "description": "Gestão simples do budget diário de cada mês.",
+  "lang": "pt-PT",
+  "start_url": "./?p=mes",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4F5F7",
+  "theme_color": "#0F172A",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

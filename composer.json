@@ -1,0 +1,12 @@
+{
+    "name": "pessoal/budget-diario",
+    "description": "Gestão simples do budget diário (PHP + SQLite)",
+    "type": "project",
+    "require": {
+        "php": ">=8.2",
+        "ext-pdo_sqlite": "*",
+        "ext-zip": "*",
+        "minishlink/web-push": "^9.0"
+    },
+    "config": { "optimize-autoloader": true }
+}
